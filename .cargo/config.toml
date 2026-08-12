@@ -1,0 +1,4 @@
+# this repo builds a host-side demo; the user-global cargo config defaults to
+# an embedded (no_std) target, so pin the host target here
+[build]
+target = "aarch64-apple-darwin"

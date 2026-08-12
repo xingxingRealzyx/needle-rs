@@ -1,0 +1,9 @@
+/target/
+/.venv/
+
+# downloaded / generated model artifacts (see README for how to fetch & rebuild)
+assets/*.pkl
+assets/*.onnx
+
+/export/__pycache__/
+assets/*.onnx.data
